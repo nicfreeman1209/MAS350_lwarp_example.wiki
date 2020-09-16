@@ -10,7 +10,7 @@ Most importantly, lwarp requires **only minor changes to existing tex code**.
 It supports a wide array of standard tex packages, and you can use it in combination with your usual tex editor.
 It seems to work nicely, so I wrote this wiki page on how to get started with it.
 
-#### Here's an **example** of the results, using Chapter 1 of my MAS350 notes (~100 a4 pages). 
+#### Here's an **example** of the results, using Chapter 1 of my MAS350 notes
 * Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
 * Here's the [first page of the HTML version](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/An-example-non-measurable-set-star.html#autosec-8), here's [a later page ](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/Measure-Spaces-Measure.html#autosec-30) with plenty of cross-referencing, environments and formulae
 * Here's the [source code which generated them both](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/MAS350-converted.tex) - some extra bits at top, but its just a normal tex file!
