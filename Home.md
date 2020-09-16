@@ -106,7 +106,7 @@ I suggest not doing this.
 
 If you're feeling adventurous you can check texmaker -> options -> configure texmaker -> commands, 
 and hijack its build process to run both the pdf output and the html output automatically.
-I personally prefer working most of the time just with the tex/pdf inside texmaker, and only occasionally building the html (manually).
+I prefer working most of the time just with the tex/pdf inside texmaker, and only occasionally building the html (manually).
 
 Top level of how lwarp works (I think): including the lwarp package causes the normal tex build process to output lots of extra info/files,
 which are then picked up by lwarpmk to generate the html. There is a lot of work going on to make it play nicely with commonly used tex packages.
