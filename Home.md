@@ -28,7 +28,6 @@ I expect you also need administrator rights on your machine.
 Instructions for miktex users:
 1. Use the miktex console to fully update miktex, including the latest miktex-misc package
 2. Use the miktex console to install the lwarp package
-3. Install perl (e.g. http://strawberryperl.com/, https://learn.perl.org/installing/unix_linux.html)
 
 For other tex distributions, particularly those without console/package managers, see Section 4 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf), or just mimic steps 1 and 2 as best you can. Note: lwarp is in texlive-latex-recommend on Debian.
 
@@ -99,9 +98,11 @@ If you're cross reference between files then of course you can't, and you just h
 It's sensible to link to the first page within the notes, rather than the 'home page' (in the sense of the html sidebar).
 This is because 100 pages of mathjax take a while to render, especially if for some reason you are trying to read them on a smartphone.
 
-If you don't remember to turn on the mathjax option, lwarp will render equation as svg images using a latex compiler. 
-I think its actually only this part of lwarp that uses perl.
-Without mathjax, it seems to result in worse quality output, perhaps also worse for accessibility purposes.
+If you don't remember to turn on the mathjax option, lwarp will want to render equations as svg images,
+which is done by running <code>lwarpml limages</code> after you build the html as described above.
+To do this you must have perl installed (e.g. http://strawberryperl.com/, https://learn.perl.org/installing/unix_linux.html).
+The resulting html pages don't look as good as mathjax, perhaps also worse for accessibility purposes.
+I suggest not doing this.
 
 If you're feeling adventurous you can check texmaker -> options -> configure texmaker -> commands, 
 and hijack its build process to run both the pdf output and the html output automatically.
