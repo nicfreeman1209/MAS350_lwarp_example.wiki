@@ -70,7 +70,7 @@ Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.
 Some are genuine, others are just good coding practice.
 I didn't run into any of these, but for completeness here are the ones that I guess will crop up most often:
 * Use png/jpg/svg with <code>\includegraphics</code>. Pdf/eps images don't work with html output. 
-* Don't use <code>[scale]</code> with <code>\includegraphics</code>, instead specify image height and width explicitly in cm/inches/etc.
+* Don't use <code>[scale]</code> with <code>\includegraphics</code>, instead use <code>[with=xx\linewidth]</code>.
 * Don't macro a math enviroment e.g. don't define <code>\beq</code> as shorthand for <code>\begin{equation}</code> and so on (but \(, $ and $$ all work fine).
 * In section names, use <code>\(...\)</code> instead of <code>$...$</code> for math (although it seemed to work OK for me regardless).
 * Don't hijack math mode to create superscripts in text mode e.g. use <code>CocaCola\textsuperscript{TM}</code> and not <code>CocaCola$^{\text{TM}}$</code>.
