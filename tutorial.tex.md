@@ -1,5 +1,6 @@
 The lwarp tutorial file consists of the following tex code.
-It can be found within the from the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf)
+It can be found within the from the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf),
+reproduced here as plain text for copy-paste-ability.
 
 ```
 % Save this as tutorial.tex for the lwarp package tutorial.
