@@ -10,10 +10,11 @@ Most importantly, lwarp requires **only minor changes to existing tex code**.
 It supports a wide array of standard tex packages, and you can use it in combination with your usual tex editor.
 It seems to work nicely, so I wrote this wiki page on how to get started with it.
 
-#### Here's an **example** of the results, using my MAS350 notes (~100 a4 pages). 
-* Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/pdf/MAS350-converted.pdf)
+#### Here's an **example** of the results, using Chapter 1 of my MAS350 notes (~100 a4 pages). 
+* Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
 * Here's the [first page of the HTML version](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/An-example-non-measurable-set-star.html#autosec-8), here's [a later page ](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/Measure-Spaces-Measure.html#autosec-30) with plenty of cross-referencing, environments and formulae
-* Here's the [source code which generated them both](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/MAS350.tex) - some extra bits at top, but its just a normal tex file!
+* Here's the [source code which generated them both](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/MAS350-converted.tex) - some extra bits at top, but its just a normal tex file!
+* [Here](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350) is the whole source folder. Only MAS350-converted.tex was created manually. 
 * [Here](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/screenshots/2.png) and [here](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/screenshots/3.png) you can see the html version interacting nicely with Firefox's accessibility tools.
 
 ## Getting started
@@ -59,8 +60,6 @@ Try something small first... say, the first section of some lecture notes.
    - So for example, if you have <code>\def\N{\mathbb{N}}</code>, add a new line with <code>\CustomizeMathJax{\def\N{\mathbb{N}}}</code> on it
 4. Sniff around above <code>\begin{document}</code> and fill in the details, like title/author fields, tocdepth, etc.
 5. Build tex/html as instructed above
-
-It might help to see [my results](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/MAS350.tex)
 
 ## Migrating tex code
 
