@@ -68,6 +68,7 @@ When you run <code>lwarpmk html</code> it gives helpful messages telling you whe
 Other things I spotted by looking at the html file in a browser.
 
 Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) list some limitations.
+Some are geneuine, others are just good coding practice.
 I didn't run into any of these, but for completeness here are the ones that I guess will crop up most often:
 * Use png/jpg/svg with <code>\includegraphics</code>. Pdf/eps images don't work with html output. 
 * Don't use <code>[scale]</code> with <code>\includegraphics</code>, instead specify image height and width explicitly in cm/inches/etc.
