@@ -72,7 +72,7 @@ Here's what I ran into (when migrating the notes of MAS350, approx 100 pages). I
 * Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
 * Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
 * The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
-* Had to change my <code>\begin{align}</code> environments into <code>$$\begin{aligned}</code>, or they didn't appear correctly in the html version. This is not ideal because <code>aligned</code> does not have per line labels; but <code>align</code> itself should work, according to the lwarp documentation, so not sure yet why it didn't work for me. '''edit:''' I've traced this to a bug inside lwarp and emailed the developer.
+* Had to change my <code>\begin{align}</code> environments into <code>$$\begin{aligned}</code>, or they didn't appear correctly in the html version. This is not ideal because <code>aligned</code> does not have per line labels; but <code>align</code> itself should work, according to the lwarp documentation, so not sure yet why it didn't work for me. _edit: I've traced this to a bug inside lwarp and emailed the developer._
 
 
 Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) list some limitations.
