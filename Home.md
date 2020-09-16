@@ -67,14 +67,6 @@ Although lwarp seems to be *very* good at supporting existing TeX packages, its 
 When you run <code>lwarpmk html</code> it gives helpful messages telling you when it can't process something, and in some cases also how to fix it. 
 Other things I spotted by looking at the html file in a browser.
 
-Here's what I ran into (when migrating the notes of MAS350, approx 100 pages). I'll also add other things as I try my other lecture course / hear from other people. Please feel free to add your own brief notes if you think they would be helpful to others.
-* Had to avoid having duplicate section headings; I had 5 subsections all called 'Exercises'. The command line of lwarpmk was helpful enough to tell me that adding e.g. <code>\section[unique_identifier]{Duplicate title}</code> solves the problem.
-* Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
-* Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
-* The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
-* Had to change my <code>\begin{align}</code> environments into <code>$$\begin{aligned}</code>, or they didn't appear correctly in the html version. This is not ideal because <code>aligned</code> does not have per line labels; but <code>align</code> itself should work, according to the lwarp documentation, so not sure yet why it didn't work for me. _edit: I've traced this to a bug inside lwarp and emailed the developer._
-
-
 Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) list some limitations.
 I didn't run into any of these, but for completeness here are the ones that I guess will crop up most often:
 * Use png/jpg/svg with <code>\includegraphics</code>. Pdf/eps images don't work with html output. 
@@ -86,8 +78,16 @@ I didn't run into any of these, but for completeness here are the ones that I gu
 * Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>.
 * Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace</code> and the like (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
+* Also, I assume that its not going to work with beamer.
 
-Also, I assume that its not going to work with beamer.
+Here's what I did run into (when migrating the notes of MAS350, approx 100 pages in total). I'll also add other things as I try my other lecture course / hear from other people. Please feel free to add your own brief notes if you think they would be helpful to others.
+* Had to avoid having duplicate section headings; I had 5 subsections all called 'Exercises'. The command line of lwarpmk was helpful enough to tell me that adding e.g. <code>\section[unique_identifier]{Duplicate title}</code> solves the problem.
+* Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
+* Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
+* The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
+* Had to change my <code>\begin{align}</code> environments into <code>$$\begin{aligned}</code>, or they didn't appear correctly in the html version. This is not ideal because <code>aligned</code> does not have per line labels; but <code>align</code> itself should work, according to the lwarp documentation, so not sure yet why it didn't work for me. _edit: I've traced this to a bug inside lwarp and emailed the developer._
+
+
 
 ## Misc 
 
