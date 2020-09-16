@@ -75,7 +75,7 @@ I didn't run into any of these, but for completeness here are the ones that I gu
 * In section names, use <code>\(...\)</code> instead of <code>$...$</code> for math (although it seemed to work OK for me regardless).
 * Don't hijack math mode to create superscripts in text mode e.g. use <code>CocaCola\textsuperscript{TM}</code> and not <code>CocaCola$^{\text{TM}}$</code>.
 * Don't manually set the page counter. Setting other counters manually seems to be fine, though.
-* Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>.
+* Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>. More generally, prefer environments over macros.
 * Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace</code> and the like (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
 * Also, I assume that its not going to work with beamer.
