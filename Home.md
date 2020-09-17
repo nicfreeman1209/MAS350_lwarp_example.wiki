@@ -86,7 +86,7 @@ I'll also add other things as I try my other lecture course / hear from other pe
 * Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
 * Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
 * The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
-* Had to change my <code>\begin{align}</code> environments into <code>$$\begin{aligned}</code>, or they didn't appear correctly in the html version. This is not ideal because <code>aligned</code> does not have per line labels; but <code>align</code> itself should work, according to the lwarp documentation, so not sure yet why it didn't work for me. _edit: I've traced this to a bug inside lwarp and emailed the developer._
+* <s><code>align</code> didn't render correctly in html _edit: With some help from the developer I traced this to a etoolbox version conflict: my miktex had two etoolbox versions, an old one in appdata and a new one in program files; the miktex console gui fails to mention that the older one exists, deleting the older one solved the problem.</s>_
 
 
 
@@ -108,11 +108,8 @@ If you're feeling adventurous you can check texmaker -> options -> configure tex
 and hijack its build process to run both the pdf output and the html output automatically.
 I prefer working most of the time just with the tex/pdf inside texmaker, and only occasionally building the html (manually).
 
-Top level of how lwarp works (I think): including the lwarp package causes the normal tex build process to output lots of extra info/files,
+Top level of how lwarp works: including the lwarp package causes the normal tex build process to output lots of extra info/files,
 which are then picked up by lwarpmk to generate the html. There is a lot of work going on to make it play nicely with commonly used tex packages.
-
-Running lwarpmk html also outputs the raw 'html' code all bundled together into a single file [docname]_html.pdf.
-In fact there is plenty of js and css involved too.
 
 ## Links
 
