@@ -67,8 +67,8 @@ When you run <code>lwarpmk html</code> it gives helpful messages telling you whe
 Other things I only spotted by looking at the html file in a browser.
 
 Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) list some limitations.
-Some are genuine, others are just good coding practice.
-I didn't run into any of these, but for completeness here are the ones that I guess will crop up most often:
+Some are genuine, but many are just good coding practice.
+I didn't run into any of them, but for completeness here are the ones that I guess will crop up most often:
 * Use png/jpg/svg with <code>\includegraphics</code>. Pdf/eps images don't work with html output. 
 * Don't use <code>[scale]</code> with <code>\includegraphics</code>, instead use <code>[width=xx\linewidth]</code>.
 * Don't macro a math enviroment e.g. don't define <code>\beq</code> as shorthand for <code>\begin{equation}</code> and so on (but \(, $ and $$ all work fine).
@@ -78,7 +78,6 @@ I didn't run into any of these, but for completeness here are the ones that I gu
 * Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>. More generally, prefer environments over macros.
 * Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace</code> and the like (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
-* Also, I assume that its not going to work with beamer.
 
 Here's what I did run into (when migrating the notes of MAS350, approx 100 pages in total). 
 I'll also add other things as I try my other lecture course / hear from other people. 
