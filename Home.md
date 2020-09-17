@@ -77,7 +77,7 @@ I didn't run into any of them, but for completeness here are the ones that I gue
 * Don't hijack math mode to create superscripts in text mode e.g. use <code>CocaCola\textsuperscript{TM}</code> and not <code>CocaCola$^{\text{TM}}$</code>.
 * Don't manually set the page counter. Setting other counters manually seems to be fine, though.
 * Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>. More generally, prefer environments over macros.
-* Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace</code> and the like (but you shouldn't be!).
+* Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace, vfill, hfill</code> and suchlike (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
 
 Here's what I did run into (when migrating the notes of MAS350, approx 100 pages in total). 
