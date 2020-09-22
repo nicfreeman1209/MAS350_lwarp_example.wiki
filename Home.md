@@ -93,7 +93,7 @@ I'll also add other things as I try my other lecture course / hear from other pe
 Running <code>lwarpmk html</code> creates a tonne of extra files.
 For a short tex document, using one folder per document is enough is sufficient to preserve sanity.
 
-However, for additional sanity, you may wish to use [this Python script](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/html_to_subfolder.py), 
+However, for additional sanity, you may wish to use [this Python script](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/_html_to_subfolder.py), 
 which runs lwarpmk and then moves/copies all necessary website files out of the working directory and into <code>./out_html/</code>.
 For multiple linked documents, I suggest creating a more sophisticated version of that script to match your own project.
 
