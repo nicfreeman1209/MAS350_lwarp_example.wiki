@@ -27,7 +27,7 @@ I expect you also need administrator rights on your machine.
 #### Installing lwarp
 
 Instructions for miktex users:
-1. Use the miktex console to fully update miktex, including the latest miktex-misc package 
+1. Use the [miktex console](https://miktex.org/howto/miktex-console) to fully update miktex, including the latest miktex-misc package 
    - Depending on your local configuration, you may have to do this in both admin mode and/or user mode of the console.
 2. Use the miktex console to install the lwarp package
 
