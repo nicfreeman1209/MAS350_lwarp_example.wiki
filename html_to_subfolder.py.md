@@ -13,8 +13,8 @@ os.makedirs("out_html")
 	
 os.system("lwarpmk html1")
 
-move_extensions = ["html", "css"]
-copy_extensions = ["png", "jpg", "txt"]
+move_extensions = ["html"]
+copy_extensions = ["png", "jpg", "txt", "css"]
 
 for ext in move_extensions:
 	files = glob("./*." + ext)
