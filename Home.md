@@ -27,7 +27,8 @@ I expect you also need administrator rights on your machine.
 #### Installing lwarp
 
 Instructions for miktex users:
-1. Use the miktex console to fully update miktex, including the latest miktex-misc package
+1. Use the miktex console to fully update miktex, including the latest miktex-misc package 
+   - Depending on your local configuration, you may have to do this in both admin mode and/or user mode of the console.
 2. Use the miktex console to install the lwarp package
 
 For other tex distributions, particularly those without console/package managers, see Section 4 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf), or just mimic steps 1 and 2 as best you can. Note: lwarp is in texlive-latex-recommend on Debian.
