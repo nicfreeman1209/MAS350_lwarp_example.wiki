@@ -21,7 +21,7 @@ For more detailed info see the [lwarp documentation](http://mirror.ox.ac.uk/site
 ## Getting started
 
 I assume you have a functional tex installation, and a tex editor. I recommend [MiKTeX](https://miktex.org/) and [TexMaker](https://www.xm1math.net/texmaker/), on which this tutorial is based.
-You will also need a command line: on Linux use the terminal; on Windows I suggest Microsoft's [PowerShell](https://github.com/PowerShell/PowerShell/releases) and [cmd.exe](https://en.wikipedia.org/wiki/Cmd.exe) will work too.
+You will also need a command line: on Linux use the terminal; on Windows I suggest Microsoft's [PowerShell](https://github.com/PowerShell/PowerShell/releases), although [cmd.exe](https://en.wikipedia.org/wiki/Cmd.exe) will work too.
 I expect you also need administrator rights on your machine.
 
 #### Installing lwarp
