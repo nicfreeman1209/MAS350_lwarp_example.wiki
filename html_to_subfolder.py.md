@@ -7,8 +7,9 @@ from glob import glob
 import os
 import shutil
 
-if not os.path.exists("./out_html"):
-	os.makedirs("out_html")
+if os.path.exists("./out_html"):
+	shutil.rmtree("./out_html/")
+os.makedirs("out_html")
 	
 os.system("lwarpmk html1")
 
