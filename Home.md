@@ -88,6 +88,14 @@ I'll also add other things as I try my other lecture course / hear from other pe
 * The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
 * At first, <code>align</code> and some similar environments didn't render correctly in html. With some help from the developer I traced this to a etoolbox version conflict: my miktex had two etoolbox versions, an old one in appdata and a new one in program files; the miktex console package manager displays only the former in 'user mode' and only the latter in 'admin mode', so I had to run it in user mode to remove the old version.
 
+### Keeping file and folder structure clean
+
+Running <code>lwarp html</code> creates a tonne of extra files.
+For a short tex document, using one folder per document is enough is sufficient to preserve sanity.
+
+However, for additional sanity, you may wish to use a [Python script https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/html_to_subfolder.py), 
+which takes care of calling lwarp and then moves/copies all necessary website files out of the working directory into <code>./out_html/</code>.
+For multiple linked documents, I suggest creating a more sophisticated version of that scripts to match your own project.
 
 
 ## Misc 
