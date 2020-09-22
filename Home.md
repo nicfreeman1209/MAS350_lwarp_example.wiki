@@ -95,7 +95,7 @@ For a short tex document, using one folder per document is enough is sufficient 
 
 However, for additional sanity, you may wish to use [this Python script](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/html_to_subfolder.py), 
 which runs lwarpmk and then moves/copies all necessary website files out of the working directory and into <code>./out_html/</code>.
-For multiple linked documents, I suggest creating a more sophisticated version of that scripts to match your own project.
+For multiple linked documents, I suggest creating a more sophisticated version of that script to match your own project.
 
 
 ## Misc 
