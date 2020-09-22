@@ -1,7 +1,7 @@
 ```
 # runs lwarpmk, moves some files and copies others
 # end result: 
-#   complete website ends up in ./out_html, whilst keeping original tex working dir moderately clean
+#   complete website ends up in ./out_html/, whilst keeping original tex working dir moderately clean
 
 from glob import glob
 import os
