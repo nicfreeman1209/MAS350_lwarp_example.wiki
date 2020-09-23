@@ -32,7 +32,7 @@ Instructions for miktex users:
    - If your miktex version is so old that it doesn't include the console, get a newer miktex version.
 2. Use the miktex console to install the lwarp package
 
-For other tex distributions, particularly those without console/package managers, see Section 4 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf), or just mimic steps 1 and 2 as best you can. Note: lwarp is in <code>texlive-latex-recommend</code> on Debian.
+For other tex distributions, particularly those without console/package managers, see Section 4 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf), or just mimic steps 1 and 2 as best you can. Note: on Debian lwarp comes with <code>apt-get texlive-latex-recommend</code>.
 
 #### Testing lwarp with mathjax
 
