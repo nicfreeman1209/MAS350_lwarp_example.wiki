@@ -102,7 +102,7 @@ For multiple linked documents, I suggest creating a more sophisticated version o
 
 ## Misc 
 
-It's sensible to link to the first page within the notes, rather than the 'home page' (in the sense of the html sidebar).
+It's sensible to link to the first page within the notes, rather than the 'full page' <name>_html.html.
 This is because 100 pages of mathjax take a while to render, especially if for some reason you are trying to read them on a smartphone.
 
 If you don't remember to turn on the mathjax option, lwarp will want to render equations as svg images,
