@@ -66,8 +66,8 @@ Try something small first... say, the first section of some lecture notes.
 ## Migrating tex code
 
 Although lwarp seems to be *very* good at supporting existing TeX packages, its likely you'll still need to modify your code a bit.
-When you run <code>lwarpmk html</code> it gives helpful messages telling you when it can't process something, and in some cases also how to fix it. 
-Other things I only spotted by looking at the html file in a browser.
+When you run <code>lwarpmk html</code> it gives a helpful error message if it can't process something,
+other things I only spotted by looking at the html file in a browser.
 
 Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) list some limitations.
 Some are genuine, but many are just good coding practice.
