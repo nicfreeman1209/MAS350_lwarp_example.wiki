@@ -60,7 +60,7 @@ Try something small first... say, the first section of some lecture notes.
 3. Tell mathjax about your macros:
    - For each macro (i.e. \def, \newcommand and suchlike): add the exact same macro inside a \CustomizeMathJax{...} block.
    - So for example, if you have <code>\def\N{\mathbb{N}}</code>, add a new line with <code>\CustomizeMathJax{\def\N{\mathbb{N}}}</code> on it
-4. Sniff around above <code>\begin{document}</code> and fill in the details, like title/author fields, tocdepth, etc.
+4. Sniff around above <code>\begin{document}</code> and fill in the details, like title/author fields, tocdepth, etc. These days I think it is a good idea to datestamp *everything*.
 5. Build tex/html as instructed above
 
 ## Migrating tex code
