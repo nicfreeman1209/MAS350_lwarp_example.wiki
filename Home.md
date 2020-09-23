@@ -87,7 +87,7 @@ I'll also add other things as I try my other lecture course / hear from other pe
 * Had to avoid having duplicate section headings; I had 5 subsections all called 'Exercises'. The command line of lwarpmk was helpful enough to tell me that adding e.g. <code>\section[unique_identifier]{Duplicate title}</code> solves the problem.
 * Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
 * Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
-* The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
+* The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the pdf title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
 * At first, <code>align</code> and some similar environments didn't render correctly in html. With some help from the developer I traced this to a etoolbox version conflict: my miktex had two etoolbox versions, an old one in appdata and a new one in program files; the miktex console package manager displays only the former in 'user mode' and only the latter in 'admin mode', so I had to run it in user mode to remove the old version.
 
 ### Keeping file and folder structure clean
