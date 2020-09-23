@@ -82,7 +82,7 @@ I didn't run into any of them, but here in brief are the ones that I guess will 
 * Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace, vfill, hfill</code> and suchlike (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
 
-Here's what I did run into (when migrating the notes of MAS350, approx 100 pages in total). 
+Here's what I did run into (migrating MAS350/MAS352, approx 300 pages in total). 
 I'll also add other things as I try my other lecture course / hear from other people. 
 * Had to avoid having duplicate section headings; I had 5 subsections all called 'Exercises'. The command line of lwarpmk was helpful enough to tell me that adding e.g. <code>\section[unique_identifier]{Duplicate title}</code> solves the problem.
 * Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
