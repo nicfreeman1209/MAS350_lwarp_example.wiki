@@ -78,7 +78,7 @@ I didn't run into any of them, but here in brief are the ones that I guess will 
 * In section names, use <code>\\(...\\)</code> instead of <code>$...$</code> for math (because they get hashed and $s are ignored by the hash).
 * Don't hijack math mode to create superscripts in text mode e.g. use <code>May 19\textsuperscript{th}</code> and not <code>May $19^{\text{th}}$</code>.
 * Don't manually set the page counter. Setting other counters manually seems to be fine, though.
-* Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>. More generally, prefer environments over macros.
+* Use <code>flushright, flushleft</code> instead of <code>raggedright, raggedleft</code>. More generally, prefer environments over macros - lwarp basically works by injecting code into environments, behind the scenes.
 * Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace, vfill, hfill</code> and suchlike (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
 
