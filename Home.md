@@ -102,9 +102,6 @@ For multiple linked documents, I suggest creating a more sophisticated version o
 
 ## Misc 
 
-Running lwarpmk html creates loads of extra files. Better to have each .tex file inside a separate folder. 
-If you're cross reference between files then of course you can't, and you just have to live with it.
-
 It's sensible to link to the first page within the notes, rather than the 'home page' (in the sense of the html sidebar).
 This is because 100 pages of mathjax take a while to render, especially if for some reason you are trying to read them on a smartphone.
 
