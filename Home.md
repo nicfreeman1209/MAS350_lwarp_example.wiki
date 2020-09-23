@@ -88,7 +88,7 @@ I'll also add other things as I try my other lecture course / hear from other pe
 * Had to remove an <code>\if\else\fi</code> block that spanned over 1000 lines (!) because this apparently confused it. Normal sized <code>\if\else\fi</code> blocks appear to be fine.
 * Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
 * The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the pdf title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
-* Had to change <code>\begin{alignat}code> to <code>$$\begin{alignedat}</code>. This has the disadvantage that alignedat doesn't allow to number equations individually, which didn't matter in my case.
+* Had to change <code>\begin{alignat}code> to <code>$$\begin{alignedat}</code>. This has the disadvantage that alignedat doesn't allow to label equations individually, which didn't matter in my case.
 
 ### Keeping file and folder structure clean
 
