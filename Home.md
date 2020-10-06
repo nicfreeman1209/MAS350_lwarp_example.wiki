@@ -74,6 +74,7 @@ Some are genuine, but many are just good coding practice.
 I didn't run into any of them, but here in brief are the ones that I guess will crop up most often:
 * Use png/jpg/svg with <code>\includegraphics</code>. Html doesn't support pdf/eps images. 
 * Don't use <code>\includegraphics[scale=...]{...}</code>, instead use e.g. <code>\includegraphics[width=0.5\linewidth]{...}</code>.
+* You can add alt text to images with <code>\includegraphics[alt={Some text.}]{filename}</code>
 * Don't macro a math enviroment e.g. don't define <code>\beq</code> as shorthand for <code>\begin{equation}</code> and so on (but \\(, $ and $$ all work fine).
 * In section names, use <code>\\(...\\)</code> instead of <code>$...$</code> for math (because they get hashed and $s are ignored by the hash).
 * Don't hijack math mode to create superscripts in text mode e.g. use <code>May 19\textsuperscript{th}</code> and not <code>May $19^{\text{th}}$</code>.
