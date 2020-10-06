@@ -95,7 +95,7 @@ I'll also add other things as I try my other lecture course / hear from other pe
 
 To increase the accessibility of HTML output:
 * You can add alt text to images with <code>\includegraphics[alt={Some text.}]{filename}</code>
-* I've made a [sans serif version](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/sans-serif-lwarp-sagebrush.css) of the lwarp sagebrush skin. To use it, set <code>\CSSFilename{sans-serif-lwarp-sagebrush.css}</code>,
+* I've made a [sans serif version](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/sans-serif-lwarp-sagebrush.css) of the lwarp sagebrush skin. To use it, download the file and set <code>\CSSFilename{sans-serif-lwarp-sagebrush.css}</code>,
 which is found just above <code>\begin{document}</code>
 
 
