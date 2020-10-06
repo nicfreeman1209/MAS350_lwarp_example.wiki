@@ -4,7 +4,7 @@
 * The resulting pdf is identical to usual. The compilation process is unchanged.
 * The resulting html pages use MathJax/MathML to render equations, tables, etc. 
 
-So, the idea is that the pdf can be used 'as normal' for teaching, and the html pages may be used for accessibility purposes, or both for both, etc.
+So, the idea is that the pdf can be used 'as normal' for teaching, and the html pages may be used for accessibility purposes, or both for different parts of both, etc.
 
 Most importantly, lwarp requires **only minor changes to existing tex code**. 
 It supports a wide array of standard tex packages, and you can use it in combination with your usual tex editor.
