@@ -74,7 +74,6 @@ Some are genuine, but many are just good coding practice.
 I didn't run into any of them, but here in brief are the ones that I guess will crop up most often:
 * Use png/jpg/svg with <code>\includegraphics</code>. Html doesn't support pdf/eps images. 
 * Don't use <code>\includegraphics[scale=...]{...}</code>, instead use e.g. <code>\includegraphics[width=0.5\linewidth]{...}</code>.
-* You can add alt text to images with <code>\includegraphics[alt={Some text.}]{filename}</code>
 * Don't macro a math enviroment e.g. don't define <code>\beq</code> as shorthand for <code>\begin{equation}</code> and so on (but \\(, $ and $$ all work fine).
 * In section names, use <code>\\(...\\)</code> instead of <code>$...$</code> for math (because they get hashed and $s are ignored by the hash).
 * Don't hijack math mode to create superscripts in text mode e.g. use <code>May 19\textsuperscript{th}</code> and not <code>May $19^{\text{th}}$</code>.
@@ -90,6 +89,15 @@ I'll also add other things as I try my other lecture course / hear from other pe
 * Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
 * The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the pdf title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
 * Had to change <code>\begin{alignat}</code> to <code>$$\begin{alignedat}</code>. This has the disadvantage that alignedat doesn't allow to label equations individually, which didn't matter in my case. Fortunately <code>align</code> itself works fine, so the limitation is reasonably small.
+
+
+### Accessibility
+
+To increase the accessibility of HTML output:
+* You can add alt text to images with <code>\includegraphics[alt={Some text.}]{filename}</code>
+* I've made a [sans serif version](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/sans-serif-lwarp-sagebrush.css) of the lwarp sagebrush skin. To use it, set <code>\CSSFilename{sans-serif-lwarp-sagebrush.css}</code>,
+which is found just above <code>\begin{document}</code>
+
 
 ### Keeping file and folder structure clean
 
