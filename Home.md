@@ -11,6 +11,8 @@ It supports a wide array of standard tex packages, and you can use it in combina
 It seems to work nicely, so I wrote this wiki page on how to get started with it.
 For more detailed info see the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) itself.
 
+Note that lwarp does not support beamer slides. This tutorial is intended only for lecture notes.
+
 #### Here's an **example** of the results, using Chapter 1 of my MAS350 notes
 * Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
 * Here's the [first page of the HTML version](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/out_html/Measure-Spaces-Measure.html#autosec-8), here's [a later page ](https://nicfreeman1209.github.io/MAS350_lwarp_example/MAS350/out_html/An-example-non-measurable-set.html#autosec-30) with plenty of cross-referencing, environments and formulae
