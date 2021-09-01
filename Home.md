@@ -4,14 +4,15 @@
 * The resulting pdf is identical to usual. The compilation process is unchanged.
 * The resulting html pages use MathJax/MathML to render equations, tables, etc. 
 
-So, the idea is that the pdf can be used 'as normal' for teaching, and the html pages may be used for accessibility purposes, or both for different parts of both, etc.
+So, the idea is that the pdf can be used 'as normal' for teaching, and the html pages may be used for accessibility purposes, or both for different parts of both, etc. 
 
 Most importantly, lwarp requires **only minor changes to existing tex code**. 
 It supports a wide array of standard tex packages, and you can use it in combination with your usual tex editor.
 It seems to work nicely, so I wrote this wiki page on how to get started with it.
+Note that lwarp does not support beamer slides. This tutorial is intended only for lecture notes.
 For more detailed info see the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) itself.
 
-Note that lwarp does not support beamer slides. This tutorial is intended only for lecture notes.
+The lwarp package is developed by [Brian Dunn](http://bdtechconcepts.com/Contact-Information.html#autosec-234).
 
 #### Here's an **example** of the results, using Chapter 1 of my MAS350 notes
 * Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
