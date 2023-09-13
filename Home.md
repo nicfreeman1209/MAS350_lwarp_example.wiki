@@ -9,7 +9,6 @@ So, the idea is that the pdf can be used 'as normal' for teaching, and the html 
 Most importantly, lwarp requires **only minor changes to existing tex code**. 
 It supports a wide array of standard tex packages, and you can use it in combination with your usual tex editor.
 It seems to work nicely, so I wrote this wiki page on how to get started with it.
-Note that lwarp does not support beamer slides!
 For more detailed info see the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) itself.
 
 The lwarp package is developed by [Brian Dunn](http://bdtechconcepts.com/Contact-Information.html#autosec-234).
