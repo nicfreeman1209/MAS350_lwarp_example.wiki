@@ -84,8 +84,7 @@ I didn't run into any of them, but here in brief are the ones that I guess will 
 * Read Section 8.2.3 if you are a heavy user of <code>hspace, vspace, vfill, hfill</code> and suchlike (but you shouldn't be!).
 * Read Section 8.3 if you are a heavy user of minipages, boxes and frames.
 
-Here's what I did run into (migrating MAS350/MAS352, approx 300 pages in total). 
-I'll also add other things as I try my other lecture course / hear from other people. 
+Here's what I did run into (migrating two full courses in summer 2021, approx 350 pages in total). 
 * Had to avoid having duplicate section headings; I had 5 subsections all called 'Exercises'. The command line of lwarpmk was helpful enough to tell me that adding e.g. <code>\section[unique_identifier]{Duplicate title}</code> solves the problem.
 * Mathjax didn't render my <code>\def\1{\mathbbm{1}}</code>, but you can get it via unicode: <code>\CustomizeMathJax{\def\1{\unicode{x1D7D9}}}</code> (there was no problem using mathbbm for equivalent <code>\R, \N</code> etc macros).
 * The <code>showkeys</code> package mildly conflicts with lwarp, and causes a blank page to appear before the pdf title page. This is not a problem, because showkeys has to be turned off anyway when you build your pdf for non-author users.
