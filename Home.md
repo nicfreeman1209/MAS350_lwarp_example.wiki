@@ -41,7 +41,7 @@ For other tex distributions, particularly those without console/package managers
 Instructions for texmaker users:
 1. Get the tutorial.tex file; you can type <code>texdoc -l lwarp_tutorial.txt</code> into the command line or retrieve it from [here](https://github.com/nicfreeman1209/MAS350_lwarp_example/wiki/tutorial.tex)
 2. Open tutorial.tex in texmaker
-3. Find the commented out line mentioning mathjax, near the top, and uncomment it
+3. Find the commented out line mentioning mathjax, near the top, and uncomment it _(this lets you use mathjax for formulae, rather than svg/perl)_
 4. Build the tex file within texmaker as normal, to produce tutorial.pdf
 5. From the command line, run <code>lwarpmk html</code> in your working dir to generate <code>tutorial_html.html</code>
 6. Open the pdf (in e.g. adobe) and the html file (in a browser) and check they look OK.
