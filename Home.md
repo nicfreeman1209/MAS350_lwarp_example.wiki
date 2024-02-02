@@ -11,7 +11,7 @@ It supports a wide array of standard tex packages, and you can use it in combina
 It seems to work nicely, so I wrote this wiki page on how to get started with it.
 For more detailed info see the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) itself.
 
-The lwarp package is developed by [Brian Dunn](https://github.com/bdtc/lwarp).
+The lwarp package is developed by Brian Dunn at [https://github.com/bdtc/lwarp](https://github.com/bdtc/lwarp).
 
 #### Here's an **example** of the results, using Chapter 1 of my MAS350 notes
 * Here's the usual [pdf file](https://raw.githubusercontent.com/nicfreeman1209/MAS350_lwarp_example/master/MAS350/MAS350-converted.pdf)
@@ -130,7 +130,7 @@ It knows about a wide range of specific environments (\begin{...} ... \end{...})
 
 ## Links
 
-[lwarp developers website](http://bdtechconcepts.com/LaTeX-HTML-Converter-lwarp-package.html#autosec-155)
+[lwarp development](https://github.com/bdtc/lwarp)
 
 [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf)
 
