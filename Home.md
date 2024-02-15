@@ -47,6 +47,8 @@ Instructions for texmaker users:
 6. Open the pdf (in e.g. adobe) and the html file (in a browser) and check they look OK.
 
 For other tex editors, I imagine it works the same...
+If not, try changing the build process to run only pdflatex, instead of e.g. pdflatex+bibtex+etx.
+
 
 When you run lwarpmk html for the first time it seems you need to run it twice, just like with pdflatex (to get the cross referencing in).
 If it tells you the file is already up to date, use <code>lwarpmk html1</code> to force a build.
@@ -67,14 +69,14 @@ Try something small first... say, the first section of some lecture notes.
 
 ## Migrating tex code
 
-Although lwarp seems to be *very* good at supporting existing TeX packages, its likely you'll still need to modify your code a bit.
+Although lwarp seems to be *very* good at supporting existing TeX packages, it's likely you'll still need to modify your code a bit.
 When you run <code>lwarpmk html</code> it gives a helpful error message if it can't process something,
 other things I only spotted by looking at the html file in a browser.
 
 Sections 6 and 8 of the [lwarp documentation](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/lwarp/lwarp.pdf) list some limitations.
 Some are genuine, but many are just good coding practice.
 I didn't run into any of them, but here in brief are the ones that I guess will crop up most often:
-* Use png/jpg/svg with <code>\includegraphics</code>. Html doesn't support pdf/eps images. 
+* Use png/jpg/svg with <code>\includegraphics</code>. Html doesn't support pdf/eps images. If you need pdf/eps images, lwarp contains some image conversion utilities; see the documentation.
 * Don't use <code>\includegraphics[scale=...]{...}</code>, instead use e.g. <code>\includegraphics[width=0.5\linewidth]{...}</code>.
 * Don't macro an enviroment e.g. don't define <code>\beq</code> as shorthand for <code>\begin{equation}</code> and so on (but \\(, $ and $$ all work fine).
 * In section names, use <code>\\(...\\)</code> instead of <code>$...$</code> for math (because they get hashed and $s are ignored by the hash).
