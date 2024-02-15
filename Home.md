@@ -47,7 +47,7 @@ Instructions for texmaker users:
 6. Open the pdf (in e.g. adobe) and the html file (in a browser) and check they look OK.
 
 For other tex editors, I imagine it works the same...
-If not, try changing the build process to run only pdflatex, instead of e.g. pdflatex+bibtex+etx.
+If not, try changing the build process to run only pdflatex, instead of e.g. pdflatex+bibtex+etc.
 
 
 When you run lwarpmk html for the first time it seems you need to run it twice, just like with pdflatex (to get the cross referencing in).
