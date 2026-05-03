@@ -24,7 +24,7 @@ The lwarp package is developed by Brian Dunn at [https://github.com/bdtc/lwarp](
 
 I assume you have a functional tex installation, and a tex editor. I recommend [MiKTeX](https://miktex.org/) and [TexMaker](https://www.xm1math.net/texmaker/), on which this tutorial is based.
 You will also need a command line: on Linux use the terminal; on Windows I suggest Microsoft's [PowerShell](https://github.com/PowerShell/PowerShell/releases) or the [Ubuntu terminal via WSL](https://ubuntu.com/tutorials/ubuntu-on-windows#1-overview), although [cmd.exe](https://en.wikipedia.org/wiki/Cmd.exe) will work too.
-I expect you also need administrator rights on your machine os,
+I expect you also need administrator rights on your machine or,
 at the very least, the ability to install & update TeX packages.
 
 #### Installing lwarp
