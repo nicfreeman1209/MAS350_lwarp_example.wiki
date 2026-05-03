@@ -98,7 +98,11 @@ Here's what I did run into (migrating two full courses in summer 2021, approx 35
 
 To increase the accessibility of HTML output, the most important thing you can do is to add alt text to images with <code>\includegraphics[alt={Some text.}]{filename}</code>
 
-The (oft repeated) claim that sans serif fonts are objectively better for accessibility purpose is _false_. This claim was broadly true at some point in the past; it was caused by the low pixel counts of smaller sized computer screens of old, which made it hard to display serif fonts well. This problem is long gone with modern screens, which have been able to display all types of font for 20+ years. The modern picture of using fonts to help with various impairments is far more nuanced, see https://apastyle.apa.org/style-grammar-guidelines/paper-format/accessibility/typography for more details.
+The (oft repeated) claim that sans serif fonts are objectively better for accessibility purpose is _false_. This claim was broadly true at some point in the past; it was caused by the low pixel counts of smaller sized computer screens of old, which made it hard to display serif fonts well. Modern screens are able to display all types of font well, and have been able to do so for 20+ years. Modern techniques for using fonts to help with various impairments is far more nuanced - see [e.g. this page](https://apastyle.apa.org/style-grammar-guidelines/paper-format/accessibility/typography) for more details.
+Nonetheless, if your (misguided!) guidelines require it, or if you just prefer it, here is a [sans serif version](https://github.com/nicfreeman1209/MAS350_lwarp_example/blob/master/MAS350/sans-serif-lwarp-sagebrush.css) of the lwarp sagebrush skin. To use it, download the file and set <code>\CSSFilename{sans-serif-lwarp-sagebrush.css}</code>,
+which is found just above <code>\begin{document}</code>.  
+
+
 
 
 ### Keeping file and folder structure clean
